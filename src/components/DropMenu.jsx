@@ -22,7 +22,7 @@ const menuData = {
     },
     {
       image: {
-        src: 'https://maisoncorbeil.com/media/cache/dakzilla_intervention/62059bcf85d52cea16eb85102c6fbeb8/3000x2000-blog-img-117784.jpg',
+        src: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=75',
         alt: 'Accent Chair',
         linkText: 'SHOP ACCENT CHAIRS',
         id: 'chairs',

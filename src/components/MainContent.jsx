@@ -8,7 +8,7 @@ const MainContent = () => {
       {/* Hero Section for Living */}
       <div className="hero-section">
         <img
-          src="https://www.cielohome.co.uk/154477-large_default/peyton-acacia-wood-coffee-table.jpg"
+          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=2000&q=75"
           alt="Living Room"
           className="hero-image"
         />
@@ -56,7 +56,7 @@ const MainContent = () => {
       {/* Hero Section for Outdoor */}
       <div className="hero-section">
         <img
-          src="https://highemporium.com/cdn/shop/articles/a_hallway_with_recessed_lighting.webp?v=1710682261&width=1100"
+          src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=2000&q=75"
           alt="Lighting Space"
           className="hero-image"
         />
